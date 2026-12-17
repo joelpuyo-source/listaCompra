@@ -6,7 +6,7 @@ Aplicación Android para preparar la compra, controlar el gasto y compartir list
 
 <video src="assets/app-lista-compra.mp4" controls width="360"></video>
 
-[Ver o descargar el vídeo](assets/app-lista-compra.mp4)
+[Descargar el video](assets/app-lista-compra.mp4)
 
 ## Funcionalidades
 
